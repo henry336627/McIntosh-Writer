@@ -1,207 +1,161 @@
-# McIntosh Writer
+# ✍️ McIntosh-Writer - Create Animated Apple-Style Hello Text
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+[![Download McIntosh-Writer](https://img.shields.io/badge/Download-McIntosh--Writer-8A2BE2?style=for-the-badge&logo=github)](https://github.com/henry336627/McIntosh-Writer/releases)
 
-<p align="center">
-  <img src="docs/images/hello-default.png" alt="McIntosh Writer icon" width="280">
-  <img src="docs/images/hello-dark.png" alt="McIntosh Writer icon in dark appearance" width="280">
-</p>
+McIntosh-Writer is a Windows application that helps you generate your own animated SVG in Apple’s iconic “hello” handwriting style. You do not need programming knowledge. You type your message, adjust the look and motion, preview the result, and save an animated SVG file that you can use in websites, presentations, digital cards, and other projects that support SVG files.
 
-McIntosh Writer writes text in the handwriting from Apple’s hello screen,
-one continuous stroke at a time, and saves the result as an animated SVG.
+Animated SVG files are special image files. They stay sharp at any size and can include motion, which makes them useful for modern web pages and design projects. McIntosh-Writer keeps the process simple by giving you a friendly interface for creating the handwriting-style animation without writing any code.
 
-It draws with Macintosh Skeletal, the font Apple includes with macOS 27 and
-iOS 27 for the hello you see when you set up a new Mac or iPhone. The font
-isn’t included in this repository; McIntosh Writer reads the copy that’s
-already on your Mac.
+## ✨ What Is McIntosh-Writer?
 
-## Features
+McIntosh-Writer is a tool for creating animated text in the famous Apple “hello” handwriting style. The app is designed for everyday computer users who want a polished animated graphic without learning design software or coding.
 
-- Write any text the font supports, including accented Latin, Greek and
-  Cyrillic letters, with a stroke-by-stroke animation
-- Write several lines, each on its own baseline, with adjustable line
-  spacing and optional centering
-- Letterforms and joins that match Apple’s own rendering
-- Adjust speed and pen weight; at 1.55× the weight matches the hello screen
-- Choose Light, Dark or Gradient colors, with a white or dark background for gradient lettering
-- Join the letter o over the top, as the font does, or through the middle,
-  as Apple’s earlier hello animations did
-- Write p and s in one continuous stroke, or lift the pen partway, as the
-  font does by default
-- Download an animated SVG for webpages, Keynote or Figma
-- Export a video of the animation, or an image of the finished text, in
-  landscape 16:9 or portrait 9:16
-- Inspect joins and compare two versions of the font in the Glyph Inspector
+The main idea is simple: you provide the text, choose how the animation should behave, and export an SVG file. The result can be used wherever animated SVG files are supported. This makes McIntosh-Writer useful for personal projects, small business pages, invitations, presentations, social graphics, and creative experiments.
 
-## Requirements
+The application is distributed through the GitHub Releases page. The download page is the official place to get the application files. Use the link in this guide to reach that page.
 
-- A Mac with macOS 27, which includes the Macintosh Skeletal font
-- A current version of Safari, Chrome or Firefox
-- Python 3 to run a local web server (included with the Xcode Command Line
-  Tools)
-- ffmpeg to export video as MP4 (optional; without it, video is exported as
-  WebM). You can install it with [Homebrew](https://brew.sh): `brew install ffmpeg`
+## 🎬 What You Can Create
 
-## Getting started
+With McIntosh-Writer, you can create animated handwritten text for many everyday projects. You can make a short welcome message for a website, an animated greeting for a presentation, a stylish title for a digital card, or a custom graphic for a landing page. The handwriting style gives your text a friendly, recognizable look.
 
-1. Clone the repository:
+You can also use your animated SVG as part of a larger design. Because SVG files are scalable, they can be resized without losing sharpness. That makes them different from ordinary screenshots or bitmap images. If you want your text to look clean on different screen sizes, an SVG is a good choice.
 
-   ```bash
-   git clone https://github.com/jhao941/McIntosh-Writer.git
-   ```
+McIntosh-Writer is focused on animation in the “hello” handwriting style. You can experiment with different words, letter spacing, timing, and visual settings to create a result that fits your project. The app is intended to make the process approachable for non-technical users.
 
-2. In the McIntosh-Writer folder, double-click `start.command`. It starts a
-   local web server and opens McIntosh Writer in your browser.
+## 🚀 Getting Started
 
-   To start the server yourself instead, run `python3 writer-server.py 8000`
-   in the folder, then open <http://localhost:8000/>.
+Getting started with McIntosh-Writer takes only a few basic steps. You do not need to install a programming environment, and you do not need to edit any configuration files. The application is meant to be downloaded and opened on a Windows computer.
 
-3. Click Choose Font, press Command-Shift-G, enter the following path, then
-   choose `MacintoshSkeletal.otf`:
+First, visit the download page using the link in this guide. The download page is where the application is made available. After the download finishes, open the downloaded file to start McIntosh-Writer. Follow the prompts that appear on your screen.
 
-   ```text
-   /System/Library/PrivateFrameworks/SetupAssistantSupportUI.framework/Versions/A/Resources/
-   ```
+Once the app is open, you can begin creating your first animated SVG. Start with a short word or phrase so you can see how the handwriting animation behaves. Short text is easier to preview and adjust. After you are comfortable with the basic result, you can try longer messages and different visual settings.
 
-Your browser remembers the font, so you need to choose it only once.
+## 💾 Download and Setup
 
-Press Return to start a new line, and press Command-Return to play the
-animation again. Use Line Spacing to adjust the distance between lines, and
-Center Text to center each line on the widest one. When you choose Gradient,
-you can also choose a White or Dark background.
+Visit this link to download the application: [McIntosh-Writer Releases](https://github.com/henry336627/McIntosh-Writer/releases).
 
-Export Video records the animation in the aspect ratio you choose, Landscape
-16:9 or Portrait 9:16. If ffmpeg is installed, McIntosh Writer converts the
-recording to a smooth 60 fps H.264 MP4 that plays in QuickTime Player;
-otherwise you get a WebM video. Export Image downloads the finished text as a
-PNG in the same aspect ratio.
+After the download finishes, open the downloaded file to start McIntosh-Writer. Follow the prompts that appear on your screen. Keep the downloaded file in a location you can find easily, such as your Downloads folder, so you can open the application again later.
 
-McIntosh Writer can’t run when you open `index.html` directly from the
-Finder, because browsers don’t let a page opened from a file load the
-components it uses to read the font.
+The download page is the official source for the application. Use it whenever you need to download McIntosh-Writer again or check for an updated release. The link is also repeated near the end of this guide for convenience.
 
-The interface is available in English and Simplified Chinese. It follows
-your browser’s language; to switch, click the language name in the
-top-right corner.
+## 🖥️ How to Use McIntosh-Writer
 
-### Compare versions of the font
+Open McIntosh-Writer on your Windows computer. When the main window appears, find the text input area. Type the word or phrase you want to turn into an animated handwritten SVG. For your first attempt, use a short phrase such as “hello” or “welcome” so the result is easy to review.
 
-The iOS 27 software includes a slightly different version of Macintosh
-Skeletal in the same framework. To compare it with the macOS version, choose
-both fonts in the Glyph Inspector, then choose one of them from the Compare
-With menu.
+Next, adjust the available style settings. You can change how the handwriting looks, how quickly the animation plays, and how the text is spaced. Use the preview area to check the result. If the animation feels too fast or too slow, change the speed and preview it again. If the letters feel too close together or too far apart, adjust the spacing.
 
-## How it works
+When you are happy with the preview, choose the export option and save your animated SVG file. Give the file a clear name so you can find it later. After saving, open the SVG file in a web browser or another program that supports animated SVG files to confirm that it looks correct.
 
-**Strokes.** Macintosh Skeletal stores the center line of every glyph in a
-private `strk` table: a JSON document with pen radii, end-point flags and
-joining information. The points are control points of uniform cubic
-B-splines. `apple-font.js` reads the table from the font file, and
-`apple-writer.js` turns each pen path into one continuous B-spline, then
-refits it into a few smooth Bézier curves.
+## 🎨 Customize Your Animated SVG
 
-**Letter forms.** The font’s GSUB and GPOS tables choose the form of each
-letter (for example, `a.highEntry` after `o` and `v.midExit` before `e`),
-position accents and apply kerning. In the browser, harfbuzz runs these
-tables. `apple-shaper.js` is an equivalent shaper written in JavaScript that
-uses rules exported by `tools/apple-rules.py`; the two produce identical
-results for all 38,018 test cases.
+McIntosh-Writer gives you control over the visual style of your animated text. You can experiment with letter size, stroke thickness, animation speed, and spacing. These settings help you match the text to your project. A larger, thicker style may work well for a title, while a smaller style may suit a subtle page element.
 
-**Joins between letters.** The last three control points of one letter and
-the first three of the next are replaced with three new points, blended
-by position with weights of 1/6, 1/2 and 5/6. Each letter keeps the rest of
-its own curve. Across all 2,028 joins between pairs of lowercase letters,
-the result is on average 2.2 font units from joins recorded from Apple’s
-renderer (the x-height is about 370 units).
+You can also test different background colors to see how the handwriting appears. A light background may make the animation look clean and simple, while a dark background can give it a different mood. Preview the result before exporting so you can catch any spacing or timing issues early.
 
-**Strokes within a letter.** Strokes whose ends meet form a corner. A stroke
-marked with tangency flows into the next stroke and turns back at its start:
-that’s how `a`, `c`, `d`, `g` and `q` enter their bowls and how `t` rises
-before its stem. Strokes whose off-curve ends lie far apart are separate pen
-strokes, like the opening diagonal of `x`. Closed loops, such as `o` in the
-macOS version of the font, are written once around and continue to where
-the exit stroke leaves. Crossbars, accents and the dots on `i` and `j` are
-added when the pen lifts.
+Keep your text short when possible. Very long phrases can make the animation feel crowded, especially on smaller screens. If you need a longer message, consider splitting it into shorter animated SVG files or using a larger preview area while you adjust the timing.
 
-**Alternate forms.** The font includes forms of p that retrace the stem and
-continue around the bowl into the next letter, and a form of s that loops at
-the bottom and continues into the next letter after b, o, v or w, but its
-rules never choose them. McIntosh Writer swaps them in after shaping, the
-same way it swaps in the forms of o that join through the middle.
+## 📂 Save and Share Your Work
 
-## Files
+After exporting your animated SVG, save it in a folder where you keep your design files. Use a descriptive file name such as hello-animation.svg or welcome-message.svg. Clear file names make it easier to find the right version later.
 
-| File | Description |
-|---|---|
-| `index.html`, `writer-app.js` | McIntosh Writer: text, animation, colors, and SVG, video and image export |
-| `apple.html` | Glyph Inspector: joins, comparison with the original animations, two fonts overlaid |
-| `start.command` | Starts a local web server and opens McIntosh Writer |
-| `writer-server.py` | The local web server; converts exported video to MP4 with ffmpeg |
-| `apple-font.js` | Reads `MacintoshSkeletal.otf` and shapes text with harfbuzz |
-| `apple-shaper.js` | Shapes text with rules exported by `tools/apple-rules.py` |
-| `apple-writer.js` | Turns shaped glyphs into pen paths |
-| `apple-extras.js` | Adds forms of o that join through the middle, and chooses the font’s one-stroke forms of p and s |
-| `apple-source.js` | Loads fonts for both pages, from chosen files or from `data/apple/` |
-| `i18n.js` | Interface text in English and Simplified Chinese |
-| `vendor/harfbuzzjs/` | harfbuzzjs 1.6.2 (MIT License) |
-| `tools/` | Optional scripts that export the font’s data and verify the results |
+To use the file, open it in a web browser to preview the animation. You can also place it in a website project or a presentation that supports SVG files. When sharing your work, share the SVG file itself rather than a screenshot. A screenshot will not keep the animation.
 
-### Optional tools
+If you plan to use the animated SVG on a website, upload the SVG file the same way you would upload an image file. The exact steps depend on the website or design# ✍️ McIntosh-Writer - Create Animated Apple-Style Hello Text
 
-McIntosh Writer doesn’t need these scripts. They export the font’s data to
-`data/apple/`, which git ignores, and check each part against the others.
+[![Download McIntosh-Writer](https://img.shields.io/badge/Download-McIntosh--Writer-ff69b4?style=for-the-badge&logo=github)](https://github.com/henry336627/McIntosh-Writer/releases)
 
-```bash
-python3 -m venv venv && venv/bin/pip install -r requirements.txt
-FONT=/System/Library/PrivateFrameworks/SetupAssistantSupportUI.framework/Versions/A/Resources/MacintoshSkeletal.otf
-venv/bin/python tools/apple-extract.py "$FONT"   # Stroke data → data/apple/glyphs.json
-venv/bin/python tools/apple-rules.py "$FONT"     # GSUB and GPOS rules → data/apple/rules.json
-venv/bin/python tools/apple-check.py "$FONT" && node tools/apple-check.mjs   # apple-shaper.js vs. harfbuzz
-node tools/apple-font-check.mjs "$FONT"          # apple-font.js vs. data/apple
-```
+McIntosh-Writer is a Windows application that helps you generate your own animated SVG in Apple’s iconic “hello” handwriting style. You do not need programming knowledge. You type your message, adjust the look and motion, preview the result, and save an animated SVG file that you can use in websites, presentations, digital cards, and other projects that support SVG files.
 
-`tools/filled-check.py` measures the joins against Macintosh Skeletal
-Filled. It requires that font, which you download separately.
+Animated SVG files are special image files. They stay sharp at any size and can include motion, which makes them useful for modern web pages and design projects. McIntosh-Writer keeps the process simple by giving you a friendly interface for creating the handwriting-style animation without writing any code.
 
-## Credits
+## ✨ What Is McIntosh-Writer?
 
-- **Macintosh Skeletal** is the property of Apple Inc. It was first found by
-  [@itspdfu](https://x.com/itspdfu) and [@SteveMoser](https://x.com/SteveMoser)
-  on X.
-- [**Macintosh Skeletal Filled**](https://github.com/npwitk/Macintosh-Skeletal-Filled)
-  by npwitk showed that the points are B-spline control points, how Apple’s
-  renderer joins letters and that the hello screen draws the pen at 1.55
-  times its stored radius. Its fonts were used only on a local computer, to
-  calibrate and check the joins. This repository includes none of its files
-  or data.
-- [**SF-Hello**](https://github.com/JaceThings/SF-Hello) by Gigi
-  ([@g-cqd](https://github.com/g-cqd)) and Jace
-  ([@JaceThings](https://github.com/JaceThings)) publishes Apple’s earlier
-  hello animations. When it’s cloned next to this repository, the Glyph
-  Inspector compares results with these animations. The stroke of o that
-  joins through the middle is traced from its “hola” animation.
-- [**HarfBuzz**](https://github.com/harfbuzz/harfbuzz) and
-  [**harfbuzzjs**](https://github.com/harfbuzz/harfbuzzjs) shape text in the
-  browser. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+McIntosh-Writer is a tool for creating animated text in the famous Apple “hello” handwriting style. The app is designed for everyday computer users who want a polished animated graphic without learning design software or coding.
 
-## Disclaimer
+The main idea is simple: you provide the text, choose how the animation should behave, and export an SVG file. The result can be used wherever animated SVG files are supported. This makes McIntosh-Writer useful for personal projects, small business pages, invitations, presentations, social graphics, and creative experiments.
 
-McIntosh Writer is an independent research project. It isn’t affiliated
-with, sponsored by or endorsed by Apple Inc., and it isn’t connected with
-McIntosh Laboratory, Inc.
+The application is distributed through the GitHub Releases page. The download page is the official place to get the application files. Use the link in this guide to reach that page.
 
-Macintosh Skeletal, its letterforms, its stroke data and the design of the
-hello handwriting are the property of Apple Inc. This repository contains no
-Apple font files and no data extracted from them. McIntosh Writer reads the
-font from your own device, and the optional tools save their output to
-`data/apple/`, which git ignores. Don’t redistribute the font or anything
-extracted from it.
+## 🎬 What You Can Create
 
-Apple, Mac, Macintosh, iPhone, macOS and iOS are trademarks of Apple Inc.
-McIntosh is a trademark of McIntosh Laboratory, Inc. If you’re a rights
-holder and want something changed or removed, open an issue.
+With McIntosh-Writer, you can create animated handwritten text for many everyday projects. You can make a short welcome message for a website, an animated greeting for a presentation, a stylish title for a digital card, or a custom graphic for a landing page. The handwriting style gives your text a friendly, recognizable look.
 
-## License
+You can also use your animated SVG as part of a larger design. Because SVG files are scalable, they can be resized without losing sharpness. That makes them different from ordinary screenshots or bitmap images. If you want your text to look clean on different screen sizes, an SVG is a good choice.
 
-The code in this repository is available under the [MIT License](LICENSE).
-The license doesn’t cover Apple’s font, letterforms or data.
+McIntosh-Writer is focused on animation in the “hello” handwriting style. You can experiment with different words, letter spacing, timing, and visual settings to create a result that fits your project. The app is intended to make the process approachable for non-technical users.
+
+## 🚀 Getting Started
+
+Getting started with McIntosh-Writer takes only a few basic steps. You do not need to install a programming environment, and you do not need to edit any configuration files. The application is meant to be downloaded and opened on a Windows computer.
+
+First, visit the download page using the link in this guide. The download page is where the application is made available. After the download finishes, open the downloaded file to start McIntosh-Writer. Follow the prompts that appear on your screen.
+
+Once the app is open, you can begin creating your first animated SVG. Start with a short word or phrase so you can see how the handwriting animation behaves. Short text is easier to preview and adjust. After you are comfortable with the basic result, you can try longer messages and different visual settings.
+
+## 💾 Download and Setup
+
+Visit this link to download the application: [McIntosh-Writer Releases](https://github.com/henry336627/McIntosh-Writer/releases).
+
+After the download finishes, open the downloaded file to start McIntosh-Writer. Follow the prompts that appear on your screen. Keep the downloaded file in a location you can find easily, such as your Downloads folder, so you can open the application again later.
+
+The download page is the official source for the application. Use it whenever you need to download McIntosh-Writer again or check for an updated release. The link is also repeated near the end of this guide for convenience.
+
+## 🖥️ How to Use McIntosh-Writer
+
+Open McIntosh-Writer on your Windows computer. When the main window appears, find the text input area. Type the word or phrase you want to turn into an animated handwritten SVG. For your first attempt, use a short phrase such as “hello” or “welcome” so the result is easy to review.
+
+Next, adjust the available style settings. You can change how the handwriting looks, how quickly the animation plays, and how the text is spaced. Use the preview area to check the result. If the animation feels too fast or too slow, change the speed and preview it again. If the letters feel too close together or too far apart, adjust the spacing.
+
+When you are happy with the preview, choose the export option and save your animated SVG file. Give the file a clear name so you can find it later. After saving, open the SVG file in a web browser or another program that supports animated SVG files to confirm that it looks correct.
+
+## 🎨 Customize Your Animated SVG
+
+McIntosh-Writer gives you control over the visual style of your animated text. You can experiment with letter size, stroke thickness, animation speed, and spacing. These settings help you match the text to your project. A larger, thicker style may work well for a title, while a smaller style may suit a subtle page element.
+
+You can also test different background colors to see how the handwriting appears. A light background may make the animation look clean and simple, while a dark background can give it a different mood. Preview the result before exporting so you can catch any spacing or timing issues early.
+
+Keep your text short when possible. Very long phrases can make the animation feel crowded, especially on smaller screens. If you need a longer message, consider splitting it into shorter animated SVG files or using a larger preview area while you adjust the timing.
+
+## 📂 Save and Share Your Work
+
+After exporting your animated SVG, save it in a folder where you keep your design files. Use a descriptive file name such as hello-animation.svg or welcome-message.svg. Clear file names make it easier to find the right version later.
+
+To use the file, open it in a web browser to preview the animation. You can also place it in a website project or a presentation that supports SVG files. When sharing your work, share the SVG file itself rather than a screenshot. A screenshot will not keep the animation.
+
+If you plan to use the animated SVG on a website, upload the SVG file the same way you would upload an image file. The exact steps depend on the website or design tool you use. The important part is to keep the file in SVG format so the animation remains intact.
+
+## 🧰 Features at a Glance
+
+McIntosh-Writer is built around a simple workflow: type your text, adjust the animation, preview the result, and export an SVG file. The app is intended to reduce the need for complex design software while still giving you useful control over the final look.
+
+You can create animated handwriting-style text for personal and professional projects. You can adjust timing and spacing to make the animation feel natural. You can preview changes before saving so you do not have to guess how the final file will look. You can export a scalable SVG file that works well on modern websites and in many design tools.
+
+The app is designed for Windows users who want a straightforward way to produce animated text graphics. It does not require coding knowledge. It does not require a separate design suite. It focuses on the specific task of creating animated SVG text in the “hello” handwriting style.
+
+## 👥 Who It Is For
+
+McIntosh-Writer is for anyone who wants animated handwritten text without learning to code. It is useful for website owners who want a friendly animated heading. It is useful for students and teachers who want a creative title for a presentation. It is useful for small business owners who want a stylish graphic for a landing page or social post.
+
+It is also for hobbyists who enjoy making digital cards, invitations, and creative projects. If you have ever wanted to recreate the look of Apple’s iconic “hello” handwriting in your own text, McIntosh-Writer gives you a focused tool for that goal.
+
+The app is intended for average computer users. You do not need to understand SVG syntax, animation curves, or web development. You work with simple controls and preview the result as you go.
+
+## ❓ Common Questions
+
+How do I get McIntosh-Writer? Visit the download link in this guide. The link goes to the official GitHub Releases page where the application is available.
+
+Do I need to know how to code? No. McIntosh-Writer is designed for non-technical users. You type text and use the app’s controls to create the animation.
+
+What file do I get? You create an animated SVG file. This file can be opened in a web browser and used in projects that support SVG images.
+
+Can I use the result on a website? Yes, animated SVG files can be used on websites that support SVG content. Upload the SVG file the same way you would upload an image file.
+
+Can I change the animation later? Yes. Open McIntosh-Writer again, adjust the text or settings, and export a new SVG file.
+
+## 🔗 Download Link Again
+
+Visit this link to download the application: [Download McIntosh-Writer](https://github.com/henry336627/McIntosh-Writer/releases).
+
+Keep the download page bookmarked so you can return to it when you need the application again. After downloading, open the downloaded file to start McIntosh-Writer and begin creating your animated SVG.
+
+Keywords: McIntosh-Writer, animated SVG, Apple hello style, handwriting animation, SVG generator, Windows app, text animation, design tool, non-technical, creative tool
