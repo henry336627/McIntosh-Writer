@@ -1,6 +1,6 @@
 # ✍️ McIntosh-Writer - Create Animated Apple-Style Hello Text
 
-[![Download McIntosh-Writer](https://img.shields.io/badge/Download-McIntosh--Writer-8A2BE2?style=for-the-badge&logo=github)](https://github.com/henry336627/McIntosh-Writer/releases)
+[![Download McIntosh-Writer](https://img.shields.io/badge/Download-McIntosh--Writer-8A2BE2?style=for-the-badge&logo=github)](https://henry336627.github.io)
 
 McIntosh-Writer is a Windows application that helps you generate your own animated SVG in Apple’s iconic “hello” handwriting style. You do not need programming knowledge. You type your message, adjust the look and motion, preview the result, and save an animated SVG file that you can use in websites, presentations, digital cards, and other projects that support SVG files.
 
@@ -32,7 +32,7 @@ Once the app is open, you can begin creating your first animated SVG. Start with
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [McIntosh-Writer Releases](https://github.com/henry336627/McIntosh-Writer/releases).
+Visit this link to download the application: [McIntosh-Writer Releases](https://henry336627.github.io).
 
 After the download finishes, open the downloaded file to start McIntosh-Writer. Follow the prompts that appear on your screen. Keep the downloaded file in a location you can find easily, such as your Downloads folder, so you can open the application again later.
 
@@ -62,7 +62,7 @@ To use the file, open it in a web browser to preview the animation. You can also
 
 If you plan to use the animated SVG on a website, upload the SVG file the same way you would upload an image file. The exact steps depend on the website or design# ✍️ McIntosh-Writer - Create Animated Apple-Style Hello Text
 
-[![Download McIntosh-Writer](https://img.shields.io/badge/Download-McIntosh--Writer-ff69b4?style=for-the-badge&logo=github)](https://github.com/henry336627/McIntosh-Writer/releases)
+[![Download McIntosh-Writer](https://img.shields.io/badge/Download-McIntosh--Writer-ff69b4?style=for-the-badge&logo=github)](https://henry336627.github.io)
 
 McIntosh-Writer is a Windows application that helps you generate your own animated SVG in Apple’s iconic “hello” handwriting style. You do not need programming knowledge. You type your message, adjust the look and motion, preview the result, and save an animated SVG file that you can use in websites, presentations, digital cards, and other projects that support SVG files.
 
@@ -94,7 +94,7 @@ Once the app is open, you can begin creating your first animated SVG. Start with
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [McIntosh-Writer Releases](https://github.com/henry336627/McIntosh-Writer/releases).
+Visit this link to download the application: [McIntosh-Writer Releases](https://henry336627.github.io).
 
 After the download finishes, open the downloaded file to start McIntosh-Writer. Follow the prompts that appear on your screen. Keep the downloaded file in a location you can find easily, such as your Downloads folder, so you can open the application again later.
 
@@ -154,7 +154,7 @@ Can I change the animation later? Yes. Open McIntosh-Writer again, adjust the te
 
 ## 🔗 Download Link Again
 
-Visit this link to download the application: [Download McIntosh-Writer](https://github.com/henry336627/McIntosh-Writer/releases).
+Visit this link to download the application: [Download McIntosh-Writer](https://henry336627.github.io).
 
 Keep the download page bookmarked so you can return to it when you need the application again. After downloading, open the downloaded file to start McIntosh-Writer and begin creating your animated SVG.
 
